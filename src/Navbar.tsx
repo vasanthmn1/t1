@@ -71,7 +71,11 @@ const Navbar: React.FC = () => {
                 </div>
             </nav>
 
-
+            <div className="image-glass-wrapper" >
+                <a href="">
+                    <img src="https://gtecirinjalakuda.com/public/web_themeone/assets/img/course-3.webp" className="img-fluid" alt="..." />
+                </a>
+            </div>
         </div>
     );
 };
