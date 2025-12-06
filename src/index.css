@@ -214,3 +214,48 @@ body {
     left: 120%;
   }
 }
+
+/* 0 */
+
+.section-title {
+  display: inline-block;
+  /* so width fits content */
+}
+
+/* top row: "WHY US?" + blue line */
+.section-title-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.section-label {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #b7b7b7;
+  /* light grey */
+}
+
+/* blue underline */
+.section-line {
+  height: 2px;
+  width: 70px;
+  /* adjust length */
+  background: #0075d8;
+  /* blue */
+  display: inline-block;
+}
+
+/* main heading */
+.section-heading {
+  font-size: 26px;
+  /* adjust as needed */
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #384743;
+  /* dark greenish-grey */
+  margin: 0;
+}

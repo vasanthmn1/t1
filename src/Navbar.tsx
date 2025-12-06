@@ -70,12 +70,23 @@ const Navbar: React.FC = () => {
                     </ul>
                 </div>
             </nav>
-
+            {/*  */}
             <div className="image-glass-wrapper" >
                 <a href="">
                     <img src="https://gtecirinjalakuda.com/public/web_themeone/assets/img/course-3.webp" className="img-fluid" alt="..." />
                 </a>
             </div>
+            {/* 00 */}
+
+            <div className="section-title">
+                <div className="section-title-top">
+                    <span className="section-label">WHY US?</span>
+                    <span className="section-line"></span>
+                </div>
+
+                <h2 className="section-heading">MISSION &amp; VISION</h2>
+            </div>
+
         </div>
     );
 };
