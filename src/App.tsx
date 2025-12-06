@@ -5,14 +5,16 @@ import './App.css'
 import Navbar from './Navbar'
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import ContactPage from './Banner'
 function App() {
   const [count, setCount] = useState(0)
-    useEffect(() => {
-        AOS.init();
-      }, [])
+  useEffect(() => {
+    AOS.init();
+  }, [])
   return (
     <>
       <Navbar />
+      <ContactPage />
     </>
   )
 }
